@@ -1,11 +1,14 @@
 # 📦 Manifest — Multi-Tier Inventory App on AWS
 
 A 3-tier web application deployed entirely on **AWS Free Tier**, demonstrating a real-world separation of **Frontend**, **Backend**, and **Database** layers — the same architectural pattern used in production-grade systems.
+<img width="1019" height="572" alt="image" src="https://github.com/user-attachments/assets/2ecec3f4-b7e2-40b2-966b-cc8a85a0aef5" />
+
+
 
 🔗 **Live Demo:** http://capston3frontend.s3-website.ap-south-1.amazonaws.com
 
 > ⚠️ Note: The backend (EC2) and database (RDS) are stopped when not actively demoed, to stay within AWS Free Tier limits. If the live link shows "Backend Offline," the EC2/RDS instances are currently paused — this is expected behavior for a free-tier personal project, not a bug.
-<img width="639" height="721" alt="image" src="https://github.com/user-attachments/assets/cdd112f5-a503-4f55-a411-73fa8a50a509" />
+
 ---
 
 ## 🧭 Architecture
