@@ -5,7 +5,7 @@ A 3-tier web application deployed entirely on **AWS Free Tier**, demonstrating a
 🔗 **Live Demo:** http://capston3frontend.s3-website.ap-south-1.amazonaws.com
 
 > ⚠️ Note: The backend (EC2) and database (RDS) are stopped when not actively demoed, to stay within AWS Free Tier limits. If the live link shows "Backend Offline," the EC2/RDS instances are currently paused — this is expected behavior for a free-tier personal project, not a bug.
-
+<img width="639" height="721" alt="image" src="https://github.com/user-attachments/assets/cdd112f5-a503-4f55-a411-73fa8a50a509" />
 ---
 
 ## 🧭 Architecture
@@ -27,6 +27,9 @@ A 3-tier web application deployed entirely on **AWS Free Tier**, demonstrating a
 5. Frontend updates the UI live — no page reload.
 
 See [`architecture-diagram.png`](./architecture-diagram.png) for the visual diagram.
+
+
+
 
 ---
 
